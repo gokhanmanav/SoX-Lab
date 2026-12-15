@@ -7,6 +7,7 @@ This repository contains the development of battery test systems and experimenta
   <em>The SoX-Lab bench (December 2026). Back: UPS and DC power supply, wind tunnel with the constant-current boards, Li-ion fire extinguisher. Front: laptop running the control software, BMS evaluation board and the metal safety box that houses the 5S1P module.</em>
 </p>
 
+<a id="contents"></a>
 ## 📑 Contents
 
 - [Videos](#-videos)
@@ -19,14 +20,14 @@ This repository contains the development of battery test systems and experimenta
 - [Repository Structure](#-repository-structure)
 - [Project Road Map](#-project-road-map)
 - [Academic Outputs](#-academic-outputs)
-- [How to Cite](#-how-to-cite)
-- [License](#-license)
 
 ## 🎬 Videos
 
 | Test bench in operation | Main ON/OFF relay replaced with a solid-state switch |
 | :---: | :---: |
 | [![SoX-Lab test bench](https://img.youtube.com/vi/W1_VsY8HAlg/hqdefault.jpg)](https://youtu.be/W1_VsY8HAlg) | [![SoX-Lab solid-state switch update](https://img.youtube.com/vi/3YM8rF6Ua1c/hqdefault.jpg)](https://youtu.be/3YM8rF6Ua1c) |
+
+<p align="right"><a href="#-contents">⬆ Back to Contents</a></p>
 
 ## 🧪 System at a Glance
 
@@ -45,6 +46,8 @@ This repository contains the development of battery test systems and experimenta
 | Reference capacity | XTAR Dragon VP4L Plus (full charge, then 1 A discharge to cut-off), per cell, before each reference test |
 | Ambient | Room temperature, 20–25 °C |
 | Safety | LiPo Guard bag inside an Altınkaya MM-226 metal box, Magni 404 Li-ion fire extinguisher, detachable terminal blocks, UPS |
+
+<p align="right"><a href="#-contents">⬆ Back to Contents</a></p>
 
 ## 🧩 System Architecture
 
@@ -92,6 +95,8 @@ flowchart LR
     ONOFF ===|XT60| PACK
 ```
 Thin arrows are control and data links; thick lines are the power path.
+
+<p align="right"><a href="#-contents">⬆ Back to Contents</a></p>
 
 ## 🔧 Hardware and Software
 ### 1. Power circuit and constant-current boards
@@ -202,6 +207,8 @@ Before every reference test, the true capacity of each cell is measured with an 
   <em>Per-cell capacity check with the XTAR Dragon VP4L Plus.</em>
 </p>
 
+<p align="right"><a href="#-contents">⬆ Back to Contents</a></p>
+
 ## 📈 Hardware Evolution and Lessons Learned
 
 Main changes since the first prototype:
@@ -222,6 +229,8 @@ The mode-selection relay carried the whole pack current. In an electromechanical
 
 After **2,798 minutes** of RW operation, the switching relays in the current path were replaced with solid-state switches, and these events became rare. All affected intervals are flagged in `noise_flags.csv` in the dataset. We kept them in the data because they are real examples of contact faults that a BMS can meet in the field.
 
+<p align="right"><a href="#-contents">⬆ Back to Contents</a></p>
+
 ## 🧯 Safety
 
 SoX-Lab is a research prototype. If you build something similar, do it at your own risk and follow the cell manufacturer's limits.
@@ -240,6 +249,8 @@ SoX-Lab is a research prototype. If you build something similar, do it at your o
   <em>The module in its LiPo bag, connected to the L9961 evaluation board.</em>
 </p>
 
+<p align="right"><a href="#-contents">⬆ Back to Contents</a></p>
+
 ## 📊 Dataset
 
 **Random Walk Ageing Dataset for Unbalanced 5S1P Lithium-Ion Battery Modules (v1.0.0)**, DOI: [10.5281/zenodo.24106127](https://doi.org/10.5281/zenodo.24106127), CC BY 4.0.
@@ -256,10 +267,12 @@ SoX-Lab is a research prototype. If you build something similar, do it at your o
 
 ```
 SoX-Lab/
-├── docs/images/hw0   Photos, schematics and screenshots used in this README
+├── docs/images/hw0/   Photos, schematics and screenshots used in this README
 ├── LICENSE
 └── README.md
 ```
+
+<p align="right"><a href="#-contents">⬆ Back to Contents</a></p>
 
 ## 📅 Project Road Map
 
@@ -273,9 +286,12 @@ SoX-Lab/
 | Integrate the first battery cycler system for an easily adaptable architecture.                                | 🔴 Not Started |   TBD    | 2027           |
 | Create 5S1P battery pack datasets 2 (with passive voltage balancing)                                           | 🔴 Not Started |   TBD    | 2027           |
 
+<p align="right"><a href="#-contents">⬆ Back to Contents</a></p>
 
 ## 🎓 Academic Outputs
 
 * **1 December 2026** — *Physics-informed deep learning models for real-time state of health estimation of lithium-ion batteries*, **Journal of Power Sources** (Elsevier / ScienceDirect), DOI: [`10.1016/j.jpowsour.2026.241122`](https://doi.org/10.1016/j.jpowsour.2026.241122).
 * **15 November 2026** — *Random Walk Ageing Dataset for Unbalanced 5S1P Lithium-Ion Battery Modules (v1.0.0)* [Dataset], **Zenodo**, DOI: [`10.5281/zenodo.24106127`](https://doi.org/10.5281/zenodo.24106127).
 * **23–24 May 2025** — *Machine Learning-Based Battery State of Health Prediction Using Discharge Voltage*, **2025 7th International Congress on Human-Computer Interaction, Optimization and Robotic Applications (ICHORA)** (IEEE Xplore), DOI: [`10.1109/ICHORA65333.2025.11017233`](https://doi.org/10.1109/ICHORA65333.2025.11017233).
+
+<p align="right"><a href="#-contents">⬆ Back to Contents</a></p>
